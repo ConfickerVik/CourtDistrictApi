@@ -1,0 +1,46 @@
+site_name: АПИ "Подсудность"
+site_description: Документация сервиса определения подсудности по объектам недвижимости
+
+theme:
+  name: material
+  language: ru
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Обзор: index.md
+  - Архитектура: architecture.md
+  - API:
+      - Общие соглашения: api/overview.md
+      - POST /getCourtData: api/getCourtData.md
+      - GET /getLastQueryCourt: api/getLastQueryCourt.md
+      - GET /deleteLastQueryCourt: api/deleteLastQueryCourt.md
+      - GET /getCourtByAddress: api/getCourtByAddress.md
+      - GET /getCourtByCadastral: api/getCourtByCadastral.md
+      - GET /getListCourt: api/getListCourt.md
+      - GET /getListCourt2: api/getListCourt2.md
+      - GET /getListCourtByAddress: api/getListCourtByAddress.md
+      - GET /getListCourtByFias: api/getListCourtByFias.md
+      - GET /getGarInfoByCadastral: api/getGarInfoByCadastral.md
+      - GET /getGarInfoByAddress: api/getGarInfoByAddress.md
+      - GET /helpInfo: api/helpInfo.md
+  - Руководства:
+      - Параметры: guides/params.md
+      - Формат CSV: guides/csv-format.md
+      - Очистка адреса: guides/address-cleaning.md
+      - Примеры: guides/examples.md
+  - FAQ: faq.md
